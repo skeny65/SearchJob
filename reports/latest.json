@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-12-16T12:25:23+00:00",
-  "run_id": "e2e6d6f558da4d22812d10874e8b8f9f",
+  "run_at": "2026-12-17T07:18:50+00:00",
+  "run_id": "02b5598ff9a847a9b4e99f38490760f4",
   "profile_version": 3,
   "sources_ok": [
     "getonbrd",
@@ -10,13 +10,13 @@
     "sofka"
   ],
   "source_errors": {},
-  "fetched": 368,
+  "fetched": 381,
   "new_matches": 0,
   "source_counts": {
     "getonbrd": {
       "pages": 2,
-      "fetched": 122,
-      "normalized": 122,
+      "fetched": 127,
+      "normalized": 127,
       "malformed": 0
     },
     "remotive": {
@@ -33,32 +33,32 @@
     },
     "jobicy": {
       "pages": 2,
-      "fetched": 112,
-      "normalized": 112,
+      "fetched": 121,
+      "normalized": 121,
       "malformed": 0
     },
     "sofka": {
       "pages": 1,
-      "fetched": 22,
-      "normalized": 22,
+      "fetched": 21,
+      "normalized": 21,
       "malformed": 0
     }
   },
   "source_filtering": {
     "getonbrd": {
-      "evaluated": 122,
+      "evaluated": 127,
       "compatible": 0,
       "already_notified_or_reserved": 0,
       "new": 0,
       "rejected_by": {
-        "sin_nube_objetivo": 95,
+        "sin_nube_objetivo": 100,
         "nube_excluida": 36,
-        "idioma_anuncio_no_elegido": 25,
-        "modalidad_no_elegida": 80,
-        "restriccion_geografica_sin_peru": 78,
-        "cargo_fuera_del_objetivo": 96,
-        "sin_coincidencia_del_perfil": 46,
-        "ingles_requerido": 39
+        "idioma_anuncio_no_elegido": 26,
+        "modalidad_no_elegida": 83,
+        "restriccion_geografica_sin_peru": 81,
+        "cargo_fuera_del_objetivo": 99,
+        "sin_coincidencia_del_perfil": 48,
+        "ingles_requerido": 40
       }
     },
     "remotive": {
@@ -83,37 +83,37 @@
       "new": 0,
       "rejected_by": {
         "cargo_fuera_del_objetivo": 100,
-        "sin_coincidencia_del_perfil": 85,
+        "sin_coincidencia_del_perfil": 89,
         "sin_nube_objetivo": 97,
         "idioma_anuncio_no_elegido": 100,
-        "restriccion_geografica_sin_peru": 77,
-        "ingles_requerido": 16,
-        "nube_excluida": 6
+        "restriccion_geografica_sin_peru": 79,
+        "nube_excluida": 4,
+        "ingles_requerido": 15
       }
     },
     "jobicy": {
-      "evaluated": 112,
+      "evaluated": 121,
       "compatible": 0,
       "already_notified_or_reserved": 0,
       "new": 0,
       "rejected_by": {
-        "cargo_fuera_del_objetivo": 110,
-        "nube_excluida": 87,
-        "idioma_anuncio_no_elegido": 112,
-        "restriccion_geografica_sin_peru": 83,
-        "ingles_requerido": 19
+        "cargo_fuera_del_objetivo": 118,
+        "idioma_anuncio_no_elegido": 121,
+        "restriccion_geografica_sin_peru": 90,
+        "ingles_requerido": 23,
+        "nube_excluida": 94
       }
     },
     "sofka": {
-      "evaluated": 22,
+      "evaluated": 21,
       "compatible": 0,
       "already_notified_or_reserved": 0,
       "new": 0,
       "rejected_by": {
-        "cargo_fuera_del_objetivo": 21,
-        "sin_coincidencia_del_perfil": 9,
-        "sin_nube_objetivo": 15,
-        "modalidad_no_elegida": 22,
+        "cargo_fuera_del_objetivo": 20,
+        "sin_coincidencia_del_perfil": 8,
+        "sin_nube_objetivo": 14,
+        "modalidad_no_elegida": 21,
         "restriccion_geografica_sin_peru": 9,
         "nube_excluida": 3,
         "ingles_requerido": 1
@@ -121,14 +121,14 @@
     }
   },
   "rejected_by": {
-    "sin_nube_objetivo": 218,
-    "nube_excluida": 133,
-    "idioma_anuncio_no_elegido": 249,
-    "modalidad_no_elegida": 102,
-    "restriccion_geografica_sin_peru": 252,
-    "cargo_fuera_del_objetivo": 339,
-    "sin_coincidencia_del_perfil": 149,
-    "ingles_requerido": 79
+    "sin_nube_objetivo": 222,
+    "nube_excluida": 138,
+    "idioma_anuncio_no_elegido": 259,
+    "modalidad_no_elegida": 104,
+    "restriccion_geografica_sin_peru": 264,
+    "cargo_fuera_del_objetivo": 349,
+    "sin_coincidencia_del_perfil": 154,
+    "ingles_requerido": 83
   },
   "uncertain_deliveries": 0
 }
