@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-12-21T07:16:26+00:00",
-  "run_id": "3d3d591ab16a42d2b3a7bc55ff74ecca",
+  "run_at": "2026-12-22T07:34:12+00:00",
+  "run_id": "ce87e56fe10441528e51a18374a056ae",
   "profile_version": 3,
   "sources_ok": [
     "getonbrd",
@@ -10,19 +10,19 @@
     "sofka"
   ],
   "source_errors": {},
-  "fetched": 370,
+  "fetched": 363,
   "new_matches": 0,
   "source_counts": {
     "getonbrd": {
       "pages": 2,
-      "fetched": 125,
-      "normalized": 125,
+      "fetched": 123,
+      "normalized": 123,
       "malformed": 0
     },
     "remotive": {
       "pages": 1,
-      "fetched": 14,
-      "normalized": 14,
+      "fetched": 13,
+      "normalized": 13,
       "malformed": 0
     },
     "remoteok": {
@@ -33,47 +33,47 @@
     },
     "jobicy": {
       "pages": 2,
-      "fetched": 110,
-      "normalized": 110,
+      "fetched": 104,
+      "normalized": 104,
       "malformed": 0
     },
     "sofka": {
       "pages": 1,
-      "fetched": 22,
-      "normalized": 22,
+      "fetched": 24,
+      "normalized": 24,
       "malformed": 0
     }
   },
   "source_filtering": {
     "getonbrd": {
-      "evaluated": 125,
+      "evaluated": 123,
       "compatible": 0,
       "already_notified_or_reserved": 0,
       "new": 0,
       "rejected_by": {
-        "cargo_fuera_del_objetivo": 98,
+        "cargo_fuera_del_objetivo": 96,
+        "nube_excluida": 34,
         "modalidad_no_elegida": 81,
         "restriccion_geografica_sin_peru": 79,
-        "ingles_requerido": 41,
-        "idioma_anuncio_no_elegido": 26,
-        "sin_nube_objetivo": 95,
-        "nube_excluida": 34,
-        "sin_coincidencia_del_perfil": 47
+        "ingles_requerido": 39,
+        "idioma_anuncio_no_elegido": 23,
+        "sin_nube_objetivo": 92,
+        "sin_coincidencia_del_perfil": 44
       }
     },
     "remotive": {
-      "evaluated": 14,
+      "evaluated": 13,
       "compatible": 0,
       "already_notified_or_reserved": 0,
       "new": 0,
       "rejected_by": {
-        "cargo_fuera_del_objetivo": 14,
-        "sin_nube_objetivo": 13,
+        "cargo_fuera_del_objetivo": 13,
+        "sin_nube_objetivo": 12,
         "nube_excluida": 2,
-        "idioma_anuncio_no_elegido": 14,
-        "ingles_requerido": 5,
-        "sin_coincidencia_del_perfil": 10,
-        "restriccion_geografica_sin_peru": 6
+        "idioma_anuncio_no_elegido": 13,
+        "ingles_requerido": 4,
+        "sin_coincidencia_del_perfil": 9,
+        "restriccion_geografica_sin_peru": 5
       }
     },
     "remoteok": {
@@ -83,52 +83,52 @@
       "new": 0,
       "rejected_by": {
         "cargo_fuera_del_objetivo": 98,
-        "sin_coincidencia_del_perfil": 71,
-        "sin_nube_objetivo": 90,
+        "sin_coincidencia_del_perfil": 69,
+        "sin_nube_objetivo": 88,
         "idioma_anuncio_no_elegido": 99,
-        "restriccion_geografica_sin_peru": 76,
-        "ingles_requerido": 14,
-        "nube_excluida": 11
+        "restriccion_geografica_sin_peru": 75,
+        "nube_excluida": 11,
+        "ingles_requerido": 12
       }
     },
     "jobicy": {
-      "evaluated": 110,
+      "evaluated": 104,
       "compatible": 0,
       "already_notified_or_reserved": 0,
       "new": 0,
       "rejected_by": {
-        "cargo_fuera_del_objetivo": 107,
-        "nube_excluida": 87,
-        "idioma_anuncio_no_elegido": 110,
-        "ingles_requerido": 17,
-        "restriccion_geografica_sin_peru": 90
+        "cargo_fuera_del_objetivo": 101,
+        "nube_excluida": 83,
+        "idioma_anuncio_no_elegido": 104,
+        "restriccion_geografica_sin_peru": 83,
+        "ingles_requerido": 16
       }
     },
     "sofka": {
-      "evaluated": 22,
+      "evaluated": 24,
       "compatible": 0,
       "already_notified_or_reserved": 0,
       "new": 0,
       "rejected_by": {
-        "cargo_fuera_del_objetivo": 21,
-        "modalidad_no_elegida": 22,
-        "restriccion_geografica_sin_peru": 10,
-        "sin_coincidencia_del_perfil": 8,
-        "sin_nube_objetivo": 14,
-        "nube_excluida": 3,
+        "cargo_fuera_del_objetivo": 24,
+        "sin_coincidencia_del_perfil": 10,
+        "sin_nube_objetivo": 16,
+        "modalidad_no_elegida": 23,
+        "restriccion_geografica_sin_peru": 9,
+        "nube_excluida": 5,
         "ingles_requerido": 1
       }
     }
   },
   "rejected_by": {
-    "cargo_fuera_del_objetivo": 338,
-    "modalidad_no_elegida": 103,
-    "restriccion_geografica_sin_peru": 261,
-    "ingles_requerido": 78,
-    "idioma_anuncio_no_elegido": 249,
-    "sin_nube_objetivo": 212,
-    "nube_excluida": 137,
-    "sin_coincidencia_del_perfil": 136
+    "cargo_fuera_del_objetivo": 332,
+    "nube_excluida": 135,
+    "modalidad_no_elegida": 104,
+    "restriccion_geografica_sin_peru": 251,
+    "ingles_requerido": 72,
+    "idioma_anuncio_no_elegido": 239,
+    "sin_nube_objetivo": 208,
+    "sin_coincidencia_del_perfil": 132
   },
   "uncertain_deliveries": 0
 }
