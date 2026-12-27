@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-12-26T07:16:58+00:00",
-  "run_id": "2bc8e829e8aa4f4391098b34a1ef3c40",
+  "run_at": "2026-12-27T07:15:55+00:00",
+  "run_id": "022134a0f5f848a5aee153a3cf219aeb",
   "profile_version": 3,
   "sources_ok": [
     "getonbrd",
@@ -10,19 +10,19 @@
     "sofka"
   ],
   "source_errors": {},
-  "fetched": 349,
+  "fetched": 352,
   "new_matches": 0,
   "source_counts": {
     "getonbrd": {
       "pages": 2,
-      "fetched": 114,
-      "normalized": 114,
+      "fetched": 113,
+      "normalized": 113,
       "malformed": 0
     },
     "remotive": {
       "pages": 1,
-      "fetched": 12,
-      "normalized": 12,
+      "fetched": 11,
+      "normalized": 11,
       "malformed": 0
     },
     "remoteok": {
@@ -32,9 +32,9 @@
       "malformed": 0
     },
     "jobicy": {
-      "pages": 1,
-      "fetched": 96,
-      "normalized": 96,
+      "pages": 2,
+      "fetched": 101,
+      "normalized": 101,
       "malformed": 0
     },
     "sofka": {
@@ -46,33 +46,33 @@
   },
   "source_filtering": {
     "getonbrd": {
-      "evaluated": 114,
+      "evaluated": 113,
       "compatible": 0,
       "already_notified_or_reserved": 0,
       "new": 0,
       "rejected_by": {
         "cargo_fuera_del_objetivo": 90,
         "sin_coincidencia_del_perfil": 42,
-        "sin_nube_objetivo": 86,
+        "sin_nube_objetivo": 85,
         "modalidad_no_elegida": 74,
         "restriccion_geografica_sin_peru": 72,
-        "nube_excluida": 31,
-        "ingles_requerido": 36,
+        "nube_excluida": 30,
+        "ingles_requerido": 35,
         "idioma_anuncio_no_elegido": 22
       }
     },
     "remotive": {
-      "evaluated": 12,
+      "evaluated": 11,
       "compatible": 0,
       "already_notified_or_reserved": 0,
       "new": 0,
       "rejected_by": {
-        "cargo_fuera_del_objetivo": 12,
-        "sin_nube_objetivo": 11,
+        "cargo_fuera_del_objetivo": 11,
+        "sin_nube_objetivo": 10,
         "nube_excluida": 2,
-        "idioma_anuncio_no_elegido": 12,
-        "ingles_requerido": 3,
-        "sin_coincidencia_del_perfil": 8,
+        "idioma_anuncio_no_elegido": 11,
+        "ingles_requerido": 2,
+        "sin_coincidencia_del_perfil": 7,
         "restriccion_geografica_sin_peru": 4
       }
     },
@@ -82,26 +82,26 @@
       "already_notified_or_reserved": 0,
       "new": 0,
       "rejected_by": {
-        "cargo_fuera_del_objetivo": 99,
-        "nube_excluida": 11,
-        "idioma_anuncio_no_elegido": 100,
+        "cargo_fuera_del_objetivo": 100,
         "sin_coincidencia_del_perfil": 70,
-        "sin_nube_objetivo": 94,
-        "restriccion_geografica_sin_peru": 80,
-        "ingles_requerido": 8
+        "sin_nube_objetivo": 93,
+        "idioma_anuncio_no_elegido": 100,
+        "restriccion_geografica_sin_peru": 78,
+        "nube_excluida": 10,
+        "ingles_requerido": 9
       }
     },
     "jobicy": {
-      "evaluated": 96,
+      "evaluated": 101,
       "compatible": 0,
       "already_notified_or_reserved": 0,
       "new": 0,
       "rejected_by": {
-        "cargo_fuera_del_objetivo": 96,
-        "nube_excluida": 78,
-        "idioma_anuncio_no_elegido": 96,
-        "restriccion_geografica_sin_peru": 72,
-        "ingles_requerido": 20
+        "cargo_fuera_del_objetivo": 101,
+        "nube_excluida": 82,
+        "idioma_anuncio_no_elegido": 101,
+        "restriccion_geografica_sin_peru": 76,
+        "ingles_requerido": 22
       }
     },
     "sofka": {
@@ -121,14 +121,14 @@
     }
   },
   "rejected_by": {
-    "cargo_fuera_del_objetivo": 324,
-    "sin_coincidencia_del_perfil": 131,
-    "sin_nube_objetivo": 208,
+    "cargo_fuera_del_objetivo": 329,
+    "sin_coincidencia_del_perfil": 130,
+    "sin_nube_objetivo": 205,
     "modalidad_no_elegida": 100,
-    "restriccion_geografica_sin_peru": 238,
-    "nube_excluida": 128,
-    "ingles_requerido": 68,
-    "idioma_anuncio_no_elegido": 230
+    "restriccion_geografica_sin_peru": 240,
+    "nube_excluida": 130,
+    "ingles_requerido": 69,
+    "idioma_anuncio_no_elegido": 234
   },
   "uncertain_deliveries": 0
 }
