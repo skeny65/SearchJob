@@ -1,12 +1,8 @@
 {
-  "run_id": "8b1baa18eddb49058467bee18d3865a1",
-  "run_at": "2026-12-28T08:07:31+00:00",
-  "status": "sent",
+  "run_id": "aa18f340131a42ff8721dfd60606748d",
+  "run_at": "2026-12-29T08:20:32+00:00",
+  "status": "ready",
   "jobs": [],
-  "summary": "Fuentes consultadas: getonbrd, remotive, remoteok, jobicy, sofka. Fuentes con error o resultados parciales: ninguna. Avisos inciertos pendientes de revision: 0. Filtros: Azure; idioma es. getonbrd: 113 revisadas/0 compatibles/0 nuevas | remotive: 11 revisadas/0 compatibles/0 nuevas | remoteok: 100 revisadas/0 compatibles/0 nuevas | jobicy: 103 revisadas/0 compatibles/0 nuevas | sofka: 27 revisadas/0 compatibles/0 nuevas",
-  "exit_code": 0,
-  "message_ids": [
-    73
-  ],
-  "delivered_at": "2026-12-28T08:07:35+00:00"
+  "summary": "Fuentes consultadas: getonbrd, remotive, remoteok, jobicy, sofka. Fuentes con error o resultados parciales: ninguna. Avisos inciertos pendientes de revision: 0. Filtros: Azure; idioma es. getonbrd: 72 revisadas/0 compatibles/0 nuevas | remotive: 10 revisadas/0 compatibles/0 nuevas | remoteok: 100 revisadas/0 compatibles/0 nuevas | jobicy: 104 revisadas/0 compatibles/0 nuevas | sofka: 26 revisadas/0 compatibles/0 nuevas",
+  "exit_code": 0
 }
